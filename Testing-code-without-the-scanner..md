@@ -1,0 +1,1 @@
+As soon as I get OpenNI2 to recognize the device and record a scan it should be possible to substitute that scan file for the real scanner.  We could make a small library of scans to work with so every contributor doesn't need to have a scanner.
